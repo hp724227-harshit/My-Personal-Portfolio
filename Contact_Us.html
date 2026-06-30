@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harshit Prajapati - Contact Us</title>
+  <style>
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f4f8;
+      color: #2d3748;
+    }
+
+    /* ── NAVBAR ── */
+    ul.navbar {
+      list-style-type: none;
+      background-color: #0d1b2a;
+      display: flex;
+      flex-wrap: wrap;
+      margin: 0;
+      padding: 0;
+    }
+
+    ul.navbar li a {
+      display: block;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 16px 20px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    ul.navbar li a:hover { background-color: #00c9a7; color: #0d1b2a; }
+    ul.navbar li a.active { background-color: #00c9a7; color: #0d1b2a; }
+
+    /* ── PAGE HEADER ── */
+    .page-header {
+      background-color: #0d1b2a;
+      color: #ffffff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .page-header h1 { font-size: 36px; color: #00c9a7; margin-bottom: 8px; }
+    .page-header p  { font-size: 16px; color: #aabbcc; }
+
+    /* ── CONTENT ── */
+    .content {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    /* ── TWO COLUMN FLEX ── */
+    .two-col {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+    }
+
+    .col-left  { flex: 1 1 300px; }
+    .col-right { flex: 2 1 380px; }
+
+    /* ── CARD ── */
+    .card {
+      background-color: #ffffff;
+      border: 1px solid #e2e8f0;
+      padding: 28px;
+      margin-bottom: 24px;
+    }
+
+    .card h2 { font-size: 24px; color: #0d1b2a; margin-bottom: 6px; }
+    .card h3 { font-size: 16px; color: #0d1b2a; margin-bottom: 4px; }
+
+    .divider {
+      width: 50px;
+      height: 4px;
+      background-color: #00c9a7;
+      margin-bottom: 20px;
+    }
+
+    /* ── CONTACT INFO ── */
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    .contact-icon {
+      font-size: 24px;
+      width: 40px;
+      text-align: center;
+      flex-shrink: 0;
+    }
+
+    .contact-item p {
+      font-size: 14px;
+      color: #4a5568;
+      line-height: 1.6;
+    }
+
+    .contact-item strong {
+      display: block;
+      color: #0d1b2a;
+      margin-bottom: 2px;
+    }
+
+    .contact-item a {
+      color: #009e84;
+      text-decoration: none;
+    }
+
+    .contact-item a:hover {
+      text-decoration: underline;
+    }
+
+    /* ── FORM STYLES ── */
+    .form-group { margin-bottom: 18px; }
+
+    label {
+      display: block;
+      font-weight: bold;
+      font-size: 14px;
+      color: #0d1b2a;
+      margin-bottom: 6px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    textarea {
+      width: 100%;
+      padding: 10px 14px;
+      border: 1px solid #cbd5e0;
+      font-size: 14px;
+      font-family: Arial, sans-serif;
+      color: #2d3748;
+      background-color: #f7fafc;
+      outline: none;
+    }
+
+    input[type="text"]:focus,
+    input[type="email"]:focus,
+    input[type="tel"]:focus,
+    textarea:focus {
+      border: 2px solid #00c9a7;
+      background-color: #ffffff;
+    }
+
+    textarea { height: 110px; resize: vertical; }
+
+    input[type="submit"] {
+      background-color: #0d1b2a;
+      color: #00c9a7;
+      border: 2px solid #0d1b2a;
+      padding: 12px 32px;
+      font-size: 15px;
+      font-weight: bold;
+      cursor: pointer;
+      width: 100%;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #00c9a7;
+      color: #0d1b2a;
+      border-color: #00c9a7;
+    }
+
+    /* ── SOCIAL LINKS ── */
+    ul.social-list {
+      list-style-type: none;
+      padding: 0;
+    }
+
+    ul.social-list li {
+      padding: 8px 0;
+      border-bottom: 1px solid #e2e8f0;
+      font-size: 14px;
+    }
+
+    ul.social-list li:last-child { border-bottom: none; }
+
+    ul.social-list li a {
+      color: #009e84;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    ul.social-list li a:hover { text-decoration: underline; }
+
+    /* ── FOOTER ── */
+    footer {
+      background-color: #0d1b2a;
+      color: #aabbcc;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+    }
+
+    footer span { color: #00c9a7; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 600px) {
+      ul.navbar { flex-direction: column; }
+      .two-col  { flex-direction: column; }
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <ul class="navbar">
+    <li><a href="Home.html">Home</a></li>
+    <li><a href="My_profile.html">My Profile</a></li>
+    <li><a href="Education.html">Education</a></li>
+    <li><a href="My_hobbies.html">Hobbies</a></li>
+    <li><a href="Articulated_Beliefs.html">Beliefs</a></li>
+    <li><a href="Feedback_Form.html">Feedback</a></li>
+    <li><a class="active" href="Contact_Us.html">Contact</a></li>
+  </ul>
+
+  <!-- PAGE HEADER -->
+  <div class="page-header">
+    <h1>Contact Us</h1>
+    <p>I'd love to hear from you – reach out anytime!</p>
+  </div>
+
+  <!-- CONTENT -->
+  <div class="content">
+
+    <div class="two-col">
+
+      <!-- LEFT: Contact Info -->
+      <div class="col-left">
+        <div class="card">
+          <h2>Get In Touch</h2>
+          <div class="divider"></div>
+
+          <div class="contact-item">
+            <div class="contact-icon">📧</div>
+            <p>
+              <strong>Email</strong>
+              <a>25ceubs112@ddu.ac.in</a>
+            </p>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <p>
+              <strong>Location</strong>
+              Nadiad, Gujarat, India
+            </p>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">🎓</div>
+            <p>
+              <strong>University</strong>
+              Dharamsinh Desai University (DDU)
+            </p>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">🆔</div>
+            <p>
+              <strong>Roll No.</strong>
+              CE_114 / B2 / Lab-8
+            </p>
+          </div>
+        </div>
+
+        <!-- Social Links -->
+        <div class="card">
+          <h2>Social Links</h2>
+          <div class="divider"></div>
+          <ul class="social-list">
+            <li>💼 <a href="https://in.linkedin.com/in/prajapati-harshit-9a53223b6">LinkedIn Profile</a></li>
+            <li>🐙 <a href="https://github.com/hp724227-harshit?tab">GitHub Profile</a></li>
+            <li>🌐 <a href="Home.html">Personal Website</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- RIGHT: Contact Form -->
+      <div class="col-right">
+        <div class="card">
+          <h2>Send a Message</h2>
+          <div class="divider"></div>
+
+          <form action="#" method="post">
+
+            <div class="form-group">
+              <label for="full_name">Full Name *</label>
+              <input type="text" id="full_name" name="full_name" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject *</label>
+              <input type="text" id="subject" name="subject" placeholder="What is this about?" required>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" placeholder="Write your message here..." required></textarea>
+            </div>
+
+            <input type="submit" value="Send Message">
+
+          </form>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2026 | Harshit Prajapati | DDU </p>
+  </footer>
+
+</body>
+</html>

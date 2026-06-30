@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harshit Prajapati - Education</title>
+  <style>
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f4f8;
+      color: #2d3748;
+    }
+
+    /* ── NAVBAR ── */
+    ul.navbar {
+      list-style-type: none;
+      background-color: #0d1b2a;
+      display: flex;
+      flex-wrap: wrap;
+      margin: 0;
+      padding: 0;
+    }
+
+    ul.navbar li a {
+      display: block;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 16px 20px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    ul.navbar li a:hover { background-color: #00c9a7; color: #0d1b2a; }
+    ul.navbar li a.active { background-color: #00c9a7; color: #0d1b2a; }
+
+    /* ── PAGE HEADER ── */
+    .page-header {
+      background-color: #0d1b2a;
+      color: #ffffff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .page-header h1 { font-size: 36px; color: #00c9a7; margin-bottom: 8px; }
+    .page-header p  { font-size: 16px; color: #aabbcc; }
+
+    /* ── CONTENT ── */
+    .content {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    /* ── CARD ── */
+    .card {
+      background-color: #ffffff;
+      border: 1px solid #e2e8f0;
+      padding: 28px;
+      margin-bottom: 24px;
+    }
+
+    .card h2 { font-size: 24px; color: #0d1b2a; margin-bottom: 6px; }
+
+    .divider {
+      width: 50px;
+      height: 4px;
+      background-color: #00c9a7;
+      margin-bottom: 20px;
+    }
+
+    .card p { font-size: 15px; line-height: 1.8; color: #4a5568; margin-bottom: 14px; }
+
+    /* ── TABLE ── */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 15px;
+    }
+
+    table th {
+      background-color: #0d1b2a;
+      color: #ffffff;
+      padding: 12px 16px;
+      text-align: left;
+    }
+
+    table td {
+      padding: 11px 16px;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    table tr:nth-child(even) { background-color: #f7fafc; }
+    table tr:hover           { background-color: #e6fff9; }
+
+    /* ── SUBJECT FLEX GRID ── */
+    .subject-flex {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .subject-box {
+      flex: 1 1 180px;
+      background-color: #f0f4f8;
+      border: 1px solid #e2e8f0;
+      padding: 14px 18px;
+      font-size: 14px;
+      font-weight: bold;
+      color: #0d1b2a;
+    }
+
+    .subject-box:hover {
+      background-color: #00c9a7;
+      color: #ffffff;
+      border-color: #00c9a7;
+    }
+
+    /* ── ORDERED LIST ── */
+    ol.course-list {
+      padding-left: 22px;
+    }
+
+    ol.course-list li {
+      padding: 6px 0;
+      font-size: 15px;
+      color: #4a5568;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background-color: #0d1b2a;
+      color: #aabbcc;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+    }
+
+    footer span { color: #00c9a7; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 600px) {
+      ul.navbar { flex-direction: column; }
+      .subject-flex { flex-direction: column; }
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <ul class="navbar">
+    <li><a href="Home.html">Home</a></li>
+    <li><a href="My_profile.html">My Profile</a></li>
+    <li><a class="active" href="Education.html">Education</a></li>
+    <li><a href="My_hobbies.html">Hobbies</a></li>
+    <li><a href="Articulated_Beliefs.html">Beliefs</a></li>
+    <li><a href="Feedback_Form.html">Feedback</a></li>
+    <li><a href="Contact_Us.html">Contact</a></li>
+  </ul>
+
+  <!-- PAGE HEADER -->
+  <div class="page-header">
+    <h1>Education</h1>
+    <p>My academic background and qualifications</p>
+  </div>
+
+  <!-- CONTENT -->
+  <div class="content">
+
+    <!-- Academic History Table -->
+    <div class="card">
+      <h2>Academic History</h2>
+      <div class="divider"></div>
+      <table>
+        <tr>
+          <th>Level</th>
+          <th>School / College</th>
+          <th>Board</th>
+          <th>Year</th>
+          <th>Score</th>
+        </tr>
+        <tr>
+          <td>Primary School</td>
+          <td>Local School, Gujarat</td>
+          <td>GSEB</td>
+          <td>2018</td>
+          <td>Passed</td>
+        </tr>
+        <tr>
+          <td>SSC (10th)</td>
+          <td>Higher Secondary School, Gujarat</td>
+          <td>GSEB</td>
+          <td>2023</td>
+          <td>91%</td>
+        </tr>
+        <tr>
+          <td>HSC (12th) – Science</td>
+          <td>Higher Secondary School, Gujarat</td>
+          <td>GSEB</td>
+          <td>2025</td>
+          <td>94%</td>
+        </tr>
+        <tr>
+          <td>B.Tech – Computer Engineering</td>
+          <td>Dharamsinh Desai University, Nadiad</td>
+          <td>DDU</td>
+          <td>2025–2029</td>
+          <td>9.0 CGPA</td>
+        </tr>
+      </table>
+    </div>
+
+    <!-- Current Semester Subjects -->
+    <div class="card">
+      <h2>Current Semester Subjects</h2>
+      <div class="divider"></div>
+      <p>Semester 1 – B.Tech Computer Engineering at DDU:</p>
+      <div class="subject-flex">
+        <div class="subject-box">Programming in C</div>
+        <div class="subject-box">Mathematics – I (Calculus)</div>
+        <div class="subject-box">Mathematics – II (Linear Algebra)</div>
+        <div class="subject-box">Basic Electronics</div>
+        <div class="subject-box">Communication Skills</div>
+        <div class="subject-box">Web Technologies (HTML &amp; CSS)</div>
+      </div>
+    </div>
+
+    <!-- Courses Completed -->
+    <div class="card">
+      <h2>Online Courses Completed</h2>
+      <div class="divider"></div>
+      <ol class="course-list">
+        <li>HTML Full Course – W3Schools</li>
+        <li>CSS Full Course – W3Schools</li>
+        <li>Introduction to Flexbox and Responsive Design</li>
+        <li>C Programming Basics – Self Study</li>
+        <li>Problem Solving and Logical Thinking</li>
+      </ol>
+    </div>
+
+    <!-- Why Computer Engineering -->
+    <div class="card">
+      <h2>Why Computer Engineering?</h2>
+      <div class="divider"></div>
+      <p>
+        I chose Computer Engineering because I have always been curious about how technology works.
+        From websites to software, I want to understand and build things that solve real-world problems.
+        DDU is one of the best universities in Gujarat for engineering and I am proud to be a student here.
+      </p>
+      <p>
+        My goal is to become a skilled software developer and contribute to meaningful projects
+        in web development and beyond.
+      </p>
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+ <footer>
+    <p>&copy; 2026 | Harshit Prajapati | DDU </p>
+  </footer>
+
+
+</body>
+</html>

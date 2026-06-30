@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Harshit Prajapati - My Profile</title>
+
+<style>
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f4f8;
+  color: #2d3748;
+}
+
+/* ── HORIZONTAL NAVBAR ── */
+    ul.navbar {
+      list-style-type: none;
+      background-color: #0d1b2a;
+      display: flex;
+      flex-wrap: wrap;
+      margin: 0;
+      padding: 0;
+    }
+
+    ul.navbar li a {
+      display: block;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 16px 20px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    ul.navbar li a:hover {
+      background-color: #00c9a7;
+      color: #0d1b2a;
+    }
+
+    ul.navbar li a.active {
+      background-color: #00c9a7;
+      color: #0d1b2a;
+    }
+
+/* HEADER */
+.page-header {
+  background-color: #0d1b2a;
+  color: #fff;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.page-header h1 {
+  color: #00c9a7;
+}
+
+/* CONTENT */
+.content {
+  max-width: 860px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+/* CARD */
+.card {
+  background: #fff;
+  padding: 28px;
+  margin-bottom: 24px;
+  border: 1px solid #e2e8f0;
+}
+
+.divider {
+  width: 50px;
+  height: 4px;
+  background: #00c9a7;
+  margin-bottom: 20px;
+}
+
+/* PROFILE */
+.profile-flex {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* ✅ IMAGE FIXED */
+.profile-img img {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;  /* ✅ FIXED */
+  object-fit: cover;
+  border: 3px solid #00c9a7;
+}
+
+/* TEXT */
+.profile-info {
+  flex: 1;
+  min-width: 250px;
+}
+
+.profile-info p {
+  line-height: 1.8;
+}
+
+/* TABLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  background: #0d1b2a;
+  color: #fff;
+  padding: 12px;
+}
+
+td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* LIST */
+ul.styled-list {
+  padding-left: 20px;
+}
+
+ul.styled-list li {
+  margin: 6px 0;
+}
+
+/* FOOTER */
+footer {
+  background: #0d1b2a;
+  color: #aaa;
+  text-align: center;
+  padding: 15px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .profile-flex {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<ul class="navbar">
+  <li><a href="Home.html">Home</a></li>
+  <li><a class="active" href="#">My Profile</a></li>
+  <li><a href="Education.html">Education</a></li>
+  <li><a href="My_hobbies.html">Hobbies</a></li>
+  <li><a href="Articulated_Beliefs.html">Beliefs</a></li>
+  <li><a href="Feedback_Form.html">Feedback</a></li>
+  <li><a href="Contact_Us.html">Contact</a></li>
+</ul>
+
+<div class="page-header">
+  <h1>My Profile</h1>
+  <p>A little bit about who I am</p>
+</div>
+
+<div class="content">
+
+<!-- Personal Info -->
+<div class="card">
+  <h2>Personal Information</h2>
+  <div class="divider"></div>
+
+  <div class="profile-flex">
+    <div class="profile-img">
+      <img src="My_photo.jpeg" alt="Profile pic">
+    </div>
+
+    <div class="profile-info">
+      <p><strong>Full Name:</strong> Harshit Prajapati</p>
+      <p><strong>Course:</strong> B.Tech – Computer Engineering</p>
+      <p><strong>University:</strong> DDU, Nadiad</p>
+      <p><strong>Batch:</strong> 2025 – 2029</p>
+      <p><strong>Roll Number:</strong> CE_114</p>
+      <p><strong>Division:</strong> B2</p>
+      <p><strong>Hometown:</strong> Gujarat, India</p>
+    </div>
+  </div>
+</div>
+
+<!-- Academic -->
+<div class="card">
+  <h2>Academic Details</h2>
+  <div class="divider"></div>
+  <table>
+    <tr>
+      <th>Exam</th><th>Board</th><th>Year</th><th>Score</th>
+    </tr>
+    <tr>
+      <td>SSC</td><td>GSEB</td><td>2023</td><td>91%</td>
+    </tr>
+    <tr>
+      <td>HSC</td><td>GSEB</td><td>2025</td><td>94%</td>
+    </tr>
+  </table>
+</div>
+
+<!-- Skills -->
+    <div class="card">
+      <h2>Technical Skills</h2>
+      <div class="divider"></div>
+      <ul class="styled-list">
+        <li>HTML – Building web page structure</li>
+        <li>CSS – Styling and layout design</li>
+        <li>C Language – Logic and programming fundamentals</li>
+        <li>C++ – Object-Oriented Programming</li>
+        <li>Calculus – Differentiation, Integration</li>
+        <li>Linear Algebra – Matrices and Vectors</li>
+      </ul>
+    </div>
+
+<!-- Achievements -->
+ <div class="card">
+      <h2>Achievements</h2>
+      <div class="divider"></div>
+      <ul class="styled-list">
+        <li>Ranked 3rd in College STEM Quiz Competition</li>
+        <li>I win cricket Tournament.</li>
+        <li>I am currently participate into DUHACKS 5.0.</li>
+         <li>Achieved 9.0 CGPA in First Semester of B.Tech</li>
+        <li>Completed HTML &amp; CSS multi-page portfolio project</li>
+      </ul>
+  
+</div>
+
+</div>
+
+<footer>
+  <p>© 2026 | Harshit Prajapati | DDU</p>
+</footer>
+
+</body>
+</html>

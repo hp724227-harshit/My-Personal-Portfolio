@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harshit Prajapati - Feedback Form</title>
+  <style>
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f4f8;
+      color: #2d3748;
+    }
+
+    /* ── NAVBAR ── */
+    ul.navbar {
+      list-style-type: none;
+      background-color: #0d1b2a;
+      display: flex;
+      flex-wrap: wrap;
+      margin: 0;
+      padding: 0;
+    }
+
+    ul.navbar li a {
+      display: block;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 16px 20px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    ul.navbar li a:hover { background-color: #00c9a7; color: #0d1b2a; }
+    ul.navbar li a.active { background-color: #00c9a7; color: #0d1b2a; }
+
+    /* ── PAGE HEADER ── */
+    .page-header {
+      background-color: #0d1b2a;
+      color: #ffffff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .page-header h1 { font-size: 36px; color: #00c9a7; margin-bottom: 8px; }
+    .page-header p  { font-size: 16px; color: #aabbcc; }
+
+    /* ── CONTENT ── */
+    .content {
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    /* ── CARD ── */
+    .card {
+      background-color: #ffffff;
+      border: 1px solid #e2e8f0;
+      padding: 32px;
+      margin-bottom: 24px;
+    }
+
+    .card h2 { font-size: 24px; color: #0d1b2a; margin-bottom: 6px; }
+
+    .divider {
+      width: 50px;
+      height: 4px;
+      background-color: #00c9a7;
+      margin-bottom: 24px;
+    }
+
+    /* ── FORM STYLES ── */
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      font-weight: bold;
+      font-size: 14px;
+      color: #0d1b2a;
+      margin-bottom: 6px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    select,
+    textarea {
+      width: 100%;
+      padding: 10px 14px;
+      border: 1px solid #cbd5e0;
+      font-size: 14px;
+      font-family: Arial, sans-serif;
+      color: #2d3748;
+      background-color: #f7fafc;
+      outline: none;
+    }
+
+    input[type="text"]:focus,
+    input[type="email"]:focus,
+    select:focus,
+    textarea:focus {
+      border: 2px solid #00c9a7;
+      background-color: #ffffff;
+    }
+
+    textarea {
+      height: 110px;
+      resize: vertical;
+    }
+
+    /* ── RADIO BUTTONS ── */
+    .radio-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-top: 6px;
+    }
+
+    .radio-group label {
+      font-weight: normal;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+    }
+
+    /* ── SUBMIT BUTTON ── */
+    input[type="submit"] {
+      background-color: #0d1b2a;
+      color: #00c9a7;
+      border: 2px solid #0d1b2a;
+      padding: 12px 32px;
+      font-size: 15px;
+      font-weight: bold;
+      cursor: pointer;
+      width: 100%;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #00c9a7;
+      color: #0d1b2a;
+      border-color: #00c9a7;
+    }
+
+    /* ── NOTE BOX ── */
+    .note-box {
+      background-color: #e6fff9;
+      border-left: 4px solid #00c9a7;
+      padding: 14px 18px;
+      font-size: 14px;
+      color: #2d3748;
+      margin-bottom: 24px;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background-color: #0d1b2a;
+      color: #aabbcc;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+    }
+
+    footer span { color: #00c9a7; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 600px) {
+      ul.navbar { flex-direction: column; }
+      .radio-group { flex-direction: column; }
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <ul class="navbar">
+    <li><a href="Home.html">Home</a></li>
+    <li><a href="My_profile.html">My Profile</a></li>
+    <li><a href="Education.html">Education</a></li>
+    <li><a href="My_hobbies.html">Hobbies</a></li>
+    <li><a href="Articulated_Beliefs.html">Beliefs</a></li>
+    <li><a class="active" href="Feedback_Form.html">Feedback</a></li>
+    <li><a href="Contact_Us.html">Contact</a></li>
+  </ul>
+
+  <!-- PAGE HEADER -->
+  <div class="page-header">
+    <h1>Feedback Form</h1>
+    <p>Your feedback helps me improve – thank you!</p>
+  </div>
+
+  <!-- CONTENT -->
+  <div class="content">
+
+    <div class="note-box">
+      <strong>Note:</strong> Fields marked with * are required. Please fill them carefully.
+    </div>
+
+    <!-- FORM — uses required attribute (learned) and novalidate removed to keep validation ON -->
+    <div class="card">
+      <h2>Share Your Feedback</h2>
+      <div class="divider"></div>
+
+      <form action="#" method="post">
+
+        <!-- First Name -->
+        <div class="form-group">
+          <label for="fname">First Name *</label>
+          <input type="text" id="fname" name="fname" placeholder="Enter your first name" required>
+        </div>
+
+        <!-- Last Name -->
+        <div class="form-group">
+          <label for="lname">Last Name *</label>
+          <input type="text" id="lname" name="lname" placeholder="Enter your last name" required>
+        </div>
+
+        <!-- Email -->
+        <div class="form-group">
+          <label for="email">Email Address *</label>
+          <input type="email" id="email" name="email" placeholder="Enter your email" required>
+        </div>
+
+        <!-- College -->
+        <div class="form-group">
+          <label for="college">College / University *</label>
+          <input type="text" id="college" name="college" placeholder="Enter your college name" required>
+        </div>
+
+        <!-- Rating -->
+        <div class="form-group">
+          <label>Portfolio Rating *</label>
+          <div class="radio-group">
+            <label><input type="radio" name="rating" value="Excellent" required> ⭐ Excellent</label>
+            <label><input type="radio" name="rating" value="Good"> 👍 Good</label>
+            <label><input type="radio" name="rating" value="Average"> 😐 Average</label>
+            <label><input type="radio" name="rating" value="Needs Work"> 👎 Needs Work</label>
+          </div>
+        </div>
+
+        <!-- Category -->
+        <div class="form-group">
+          <label for="category">Feedback Category</label>
+          <select id="category" name="category">
+            <option value="">-- Select Category --</option>
+            <option value="design">Website Design</option>
+            <option value="content">Content Quality</option>
+            <option value="navigation">Navigation</option>
+            <option value="overall">Overall Experience</option>
+          </select>
+        </div>
+
+        <!-- Comments -->
+        <div class="form-group">
+          <label for="comments">Your Comments *</label>
+          <textarea id="comments" name="comments" placeholder="Write your feedback here..." required></textarea>
+        </div>
+
+        <!-- Submit -->
+        <input type="submit" value="Submit Feedback">
+
+      </form>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+ <footer>
+    <p>&copy; 2026 | Harshit Prajapati | DDU </p>
+  </footer>
+
+</body>
+</html>

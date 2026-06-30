@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harshit Prajapati - My Hobbies</title>
+  <style>
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f4f8;
+      color: #2d3748;
+    }
+
+    /* ── NAVBAR ── */
+    ul.navbar {
+      list-style-type: none;
+      background-color: #0d1b2a;
+      display: flex;
+      flex-wrap: wrap;
+      margin: 0;
+      padding: 0;
+    }
+
+    ul.navbar li a {
+      display: block;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 16px 20px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    ul.navbar li a:hover { background-color: #00c9a7; color: #0d1b2a; }
+    ul.navbar li a.active { background-color: #00c9a7; color: #0d1b2a; }
+
+    /* ── PAGE HEADER ── */
+    .page-header {
+      background-color: #0d1b2a;
+      color: #ffffff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .page-header h1 { font-size: 36px; color: #00c9a7; margin-bottom: 8px; }
+    .page-header p  { font-size: 16px; color: #aabbcc; }
+
+    /* ── CONTENT ── */
+    .content {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    /* ── CARD ── */
+    .card {
+      background-color: #ffffff;
+      border: 1px solid #e2e8f0;
+      padding: 28px;
+      margin-bottom: 24px;
+    }
+
+    .card h2 { font-size: 24px; color: #0d1b2a; margin-bottom: 6px; }
+
+    .divider {
+      width: 50px;
+      height: 4px;
+      background-color: #00c9a7;
+      margin-bottom: 20px;
+    }
+
+    /* ── HOBBY FLEX GRID ── */
+    .hobby-flex {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .hobby-item {
+      flex: 1 1 200px;
+      background-color: #f0f4f8;
+      border: 2px solid #e2e8f0;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .hobby-item:hover {
+      border-color: #00c9a7;
+      background-color: #e6fff9;
+    }
+
+    .hobby-icon {
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+
+    .hobby-item h3 {
+      font-size: 16px;
+      color: #0d1b2a;
+      margin-bottom: 8px;
+    }
+
+    .hobby-item p {
+      font-size: 13px;
+      color: #718096;
+      line-height: 1.6;
+    }
+
+    /* ── IMAGE ── */
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .img-flex {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .img-box {
+      flex: 1 1 200px;
+      text-align: center;
+    }
+
+    .img-box img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      border: 2px solid #e2e8f0;
+    }
+
+    .img-box p {
+      font-size: 13px;
+      color: #718096;
+      margin-top: 6px;
+    }
+
+    /* ── UNORDERED LIST ── */
+    ul.hobby-list {
+      list-style-type: circle;
+      padding-left: 24px;
+    }
+
+    ul.hobby-list li {
+      padding: 6px 0;
+      font-size: 15px;
+      color: #4a5568;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background-color: #0d1b2a;
+      color: #aabbcc;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+    }
+
+    footer span { color: #00c9a7; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 600px) {
+      ul.navbar { flex-direction: column; }
+      .hobby-flex { flex-direction: column; }
+      .img-flex  { flex-direction: column; }
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <ul class="navbar">
+    <li><a href="Home.html">Home</a></li>
+    <li><a href="My_profile.html">My Profile</a></li>
+    <li><a href="Education.html">Education</a></li>
+    <li><a class="active" href="My_hobbies.html">Hobbies</a></li>
+    <li><a href="Articulated_Beliefs.html">Beliefs</a></li>
+    <li><a href="Feedback_Form.html">Feedback</a></li>
+    <li><a href="Contact_Us.html">Contact</a></li>
+  </ul>
+
+  <!-- PAGE HEADER -->
+  <div class="page-header">
+    <h1>My Hobbies</h1>
+    <p>Things I love to do in my free time</p>
+  </div>
+
+  <!-- CONTENT -->
+  <div class="content">
+
+    <!-- Hobby Cards -->
+    <div class="card">
+      <h2>What I Enjoy</h2>
+      <div class="divider"></div>
+      <div class="hobby-flex">
+
+        <div class="hobby-item">
+          <div class="hobby-icon">💻</div>
+          <h3>Coding</h3>
+          <p>I love building websites and solving programming challenges in C and C++.</p>
+        </div>
+
+        <div class="hobby-item">
+          <div class="hobby-icon">📚</div>
+          <h3>Reading</h3>
+          <p>I enjoy reading books related to technology, science, and self-improvement.</p>
+        </div>
+
+        <div class="hobby-item">
+          <div class="hobby-icon">♟️</div>
+          <h3>Chess</h3>
+          <p>Chess sharpens my logical thinking and problem-solving ability.</p>
+        </div>
+
+        <div class="hobby-item">
+          <div class="hobby-icon">🎵</div>
+          <h3>Music</h3>
+          <p>Listening to music helps me relax and focus while studying.</p>
+        </div>
+
+        <div class="hobby-item">
+          <div class="hobby-icon">🔢</div>
+          <h3>Math Puzzles</h3>
+          <p>I enjoy solving math problems and participating in quiz competitions.</p>
+        </div>
+
+        <div class="hobby-item">
+          <div class="hobby-icon">🌐</div>
+          <h3>Web Design</h3>
+          <p>Designing and building web pages using HTML and CSS is my current favourite.</p>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Hobby Details List -->
+    <div class="card">
+      <h2>More About My Interests</h2>
+      <div class="divider"></div>
+      <ul class="hobby-list">
+        <li>I practice coding for at least 1 hour every day</li>
+        <li>I have completed several W3Schools HTML and CSS tutorials</li>
+        <li>I participate in college quiz and STEM competitions</li>
+        <li>I enjoy watching educational YouTube videos about programming</li>
+        <li>I am learning how to make my websites mobile-friendly using media queries</li>
+        <li>I like exploring new technologies and tools related to web development</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+<footer>
+    <p>&copy; 2026 | Harshit Prajapati | DDU </p>
+  </footer>
+
+
+</body>
+</html>

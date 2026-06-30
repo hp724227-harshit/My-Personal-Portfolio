@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harshit Prajapati - Articulated Beliefs</title>
+  <style>
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f4f8;
+      color: #2d3748;
+    }
+
+    /* ── NAVBAR ── */
+    ul.navbar {
+      list-style-type: none;
+      background-color: #0d1b2a;
+      display: flex;
+      flex-wrap: wrap;
+      margin: 0;
+      padding: 0;
+    }
+
+    ul.navbar li a {
+      display: block;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 16px 20px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    ul.navbar li a:hover { background-color: #00c9a7; color: #0d1b2a; }
+    ul.navbar li a.active { background-color: #00c9a7; color: #0d1b2a; }
+
+    /* ── PAGE HEADER ── */
+    .page-header {
+      background-color: #0d1b2a;
+      color: #ffffff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .page-header h1 { font-size: 36px; color: #00c9a7; margin-bottom: 8px; }
+    .page-header p  { font-size: 16px; color: #aabbcc; }
+
+    /* ── CONTENT ── */
+    .content {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    /* ── CARD ── */
+    .card {
+      background-color: #ffffff;
+      border: 1px solid #e2e8f0;
+      padding: 28px;
+      margin-bottom: 24px;
+    }
+
+    .card h2 { font-size: 24px; color: #0d1b2a; margin-bottom: 6px; }
+    .card h3 { font-size: 18px; color: #009e84; margin: 16px 0 8px; }
+
+    .divider {
+      width: 50px;
+      height: 4px;
+      background-color: #00c9a7;
+      margin-bottom: 20px;
+    }
+
+    .card p {
+      font-size: 15px;
+      line-height: 1.85;
+      color: #4a5568;
+      margin-bottom: 12px;
+    }
+
+    /* ── QUOTE BOX ── */
+    .quote-box {
+      background-color: #0d1b2a;
+      color: #00c9a7;
+      border-left: 5px solid #00c9a7;
+      padding: 18px 22px;
+      margin: 16px 0;
+      font-size: 16px;
+      font-style: italic;
+    }
+
+    /* ── BELIEF LIST ── */
+    ol.belief-list {
+      padding-left: 22px;
+    }
+
+    ol.belief-list li {
+      padding: 8px 0;
+      font-size: 15px;
+      color: #4a5568;
+      line-height: 1.7;
+    }
+
+    ol.belief-list li strong {
+      color: #0d1b2a;
+    }
+
+    /* ── BELIEF FLEX ── */
+    .belief-flex {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .belief-item {
+      flex: 1 1 220px;
+      background-color: #f0f4f8;
+      border: 2px solid #e2e8f0;
+      padding: 18px 20px;
+    }
+
+    .belief-item:hover {
+      border-color: #00c9a7;
+    }
+
+    .belief-item h4 {
+      font-size: 15px;
+      color: #0d1b2a;
+      margin-bottom: 8px;
+    }
+
+    .belief-item p {
+      font-size: 13px;
+      color: #718096;
+      margin: 0;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background-color: #0d1b2a;
+      color: #aabbcc;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+    }
+
+    footer span { color: #00c9a7; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 600px) {
+      ul.navbar { flex-direction: column; }
+      .belief-flex { flex-direction: column; }
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <ul class="navbar">
+    <li><a href="Home.html">Home</a></li>
+    <li><a href="My_profile.html">My Profile</a></li>
+    <li><a href="Education.html">Education</a></li>
+    <li><a href="My_hobbies.html">Hobbies</a></li>
+    <li><a class="active" href="Articulated_Beliefs.html">Beliefs</a></li>
+    <li><a href="Feedback_Form.html">Feedback</a></li>
+    <li><a href="Contact_Us.html">Contact</a></li>
+  </ul>
+
+  <!-- PAGE HEADER -->
+  <div class="page-header">
+    <h1>Articulated Beliefs</h1>
+    <p>My personal values and thoughts about life and learning</p>
+  </div>
+
+  <!-- CONTENT -->
+  <div class="content">
+
+    <!-- Core Philosophy -->
+    <div class="card">
+      <h2>My Core Philosophy</h2>
+      <div class="divider"></div>
+      <p>
+        I believe that every person has the ability to grow and improve with consistent effort.
+        Education is not just about memorising facts — it is about developing the ability to
+        think clearly, solve problems, and create things that help others.
+      </p>
+      <div class="quote-box">
+        "The expert in anything was once a beginner. Keep learning, keep building."
+      </div>
+      <p>
+        This quote drives me every day as I begin my journey in Computer Engineering.
+        I know I have a lot to learn, and I embrace that with excitement.
+      </p>
+    </div>
+
+    <!-- Core Beliefs List -->
+    <div class="card">
+      <h2>What I Believe In</h2>
+      <div class="divider"></div>
+      <ol class="belief-list">
+        <li><strong>Hard Work Over Talent:</strong> Consistent effort matters more than natural ability. Practice makes progress.</li>
+        <li><strong>Honesty:</strong> Being truthful — with yourself and others — is the foundation of real growth.</li>
+        <li><strong>Curiosity:</strong> Always ask "why" and "how". Curiosity leads to deeper understanding.</li>
+        <li><strong>Respect for Everyone:</strong> Every person deserves to be treated with dignity, regardless of their background.</li>
+        <li><strong>Technology for Good:</strong> Technology should be used to make life better and solve real problems.</li>
+        <li><strong>Never Stop Learning:</strong> The world changes fast. Lifelong learning is the only way to keep up.</li>
+        <li><strong>Teamwork:</strong> Great things are built by people who work together effectively.</li>
+      </ol>
+    </div>
+
+    <!-- Beliefs about Technology -->
+    <div class="card">
+      <h2>My Beliefs About Technology</h2>
+      <div class="divider"></div>
+      <div class="belief-flex">
+
+        <div class="belief-item">
+          <h4>🌐 Web is for Everyone</h4>
+          <p>The internet should be accessible, simple, and useful for all people across the world.</p>
+        </div>
+
+        <div class="belief-item">
+          <h4>📖 Open Learning</h4>
+          <p>Free resources like W3Schools have changed education — anyone can learn to code now.</p>
+        </div>
+
+        <div class="belief-item">
+          <h4>🤝 Collaboration</h4>
+          <p>The best software is built by teams who communicate well and respect each other.</p>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2026 | Harshit Prajapati | DDU </p>
+  </footer>
+
+
+</body>
+</html>
